@@ -111,6 +111,10 @@
   @media(min-width:680px){.artgrid{grid-template-columns:repeat(4,1fr)}}
   .artgrid figure{background:var(--panel);border:2px solid var(--line);padding:10px}
   .artgrid img{width:100%;height:auto;display:block;background:#000}
+  .featured-art{background:var(--panel);border:2px solid var(--gold);padding:14px;margin-bottom:18px}
+  .featured-art img{width:100%;height:auto;display:block;background:#000}
+  .featured-art figcaption{color:var(--dim);margin-top:14px}
+  .featured-art figcaption b{color:var(--ink);letter-spacing:.08em}
   .prices{
     margin-top:20px;background:var(--panel2);border:2px solid var(--line);padding:20px 24px;
     display:flex;flex-wrap:wrap;gap:14px 34px;align-items:center;
@@ -245,6 +249,10 @@
     <span class="kicker k-gold">Art</span>
     <h2>RIOT.FEVER.ZAPS.</h2>
     <p class="lede">Bold geometric canvas prints, ready to hang. Made in Hialeah, numbered and signed by the artist.</p>
+    <figure class="featured-art">
+      <img src="assets/martini-glass-monkey.jpg" alt="Martini Glass Monkey by Abel Garcia Medina: a geometric abstraction in maroon, blue, green and gold, framed and signed Abel" width="1000" height="1185" loading="lazy">
+      <figcaption><b>MARTINI GLASS MONKEY</b><br>A geometric abstraction where the figure emerges from intersecting planes of maroon, blue, green, and gold. Playful in title, deliberate in structure — every angle holds its place.<br>Abel Garcia Medina</figcaption>
+    </figure>
     <div class="artgrid">
       <figure><img src="assets/art-1.jpg" alt="Geometric canvas print, green and gold" width="800" height="1000" loading="lazy"></figure>
       <figure><img src="assets/art-2.jpg" alt="Geometric canvas print, deep reds" width="800" height="1022" loading="lazy"></figure>
